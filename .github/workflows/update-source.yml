@@ -1,7 +1,7 @@
 name: Update source
 on:
   schedule:
-    - cron: "47 2 * * *"
+    - cron: "47 6 * * *"
   workflow_dispatch:
 permissions:
   contents: write
